@@ -23,7 +23,7 @@
 
 <!-- زرار 1 -->
 <div align="center">
-  <a href="https://share.google/Rudm08UVAH5Y3W8LZ">
+  <a href="https://share.google/WiU42yvabs1DCzZ4I">
     <img src="https://img.shields.io/badge/DOWNLOAD-FB8C00?style=for-the-badge&logo=google&labelColor=1A1A1A&color=FB8C00" alt="Download" />
   </a>
 </div>
@@ -241,7 +241,7 @@
 
 <!-- زرار 2 -->
 <div align="center">
-  <a href="https://share.google/Rudm08UVAH5Y3W8LZ">
+  <a href="https://share.google/WiU42yvabs1DCzZ4I">
     <img src="https://img.shields.io/badge/DOWNLOAD-FB8C00?style=for-the-badge&logo=google&labelColor=1A1A1A&color=FB8C00" alt="Download" />
   </a>
 </div>
@@ -348,7 +348,7 @@ Home، Pro، Enterprise، Education و LTSC.
 
 <!-- زرار 3 -->
 <div align="center">
-  <a href="https://share.google/Rudm08UVAH5Y3W8LZ">
+  <a href="https://share.google/WiU42yvabs1DCzZ4I">
     <img src="https://img.shields.io/badge/DOWNLOAD-FB8C00?style=for-the-badge&logo=google&labelColor=1A1A1A&color=FB8C00" alt="Download" />
   </a>
 </div>
